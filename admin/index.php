@@ -36,6 +36,8 @@ requireAdmin('../login.php');
     <?= htmlspecialchars($_SESSION['role']) ?>
   </p>
 
+  <p><a href="products/list.php">My product</a></p>
+
   <a href="../logout.php">
     Logout
   </a>
